@@ -1,5 +1,3 @@
-# Deploy Django project with Docker, Nginx and Gunicorn
-
 ## Why are we going to do this?
 
 - When the process of a Django project is finished, in order to publish this project, we must load it on a host or VPS (virtual private server).
